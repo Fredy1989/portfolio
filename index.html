@@ -132,6 +132,26 @@
   .fstep .ln{flex:0 0 26px;display:flex;justify-content:center}
   .sigchips{display:flex;flex-wrap:wrap;gap:8px}
   .sigchips span{font-size:12.4px;color:var(--text);border:1px solid var(--line2);border-radius:7px;padding:5px 11px}
+  /* phone mockups */
+  .phones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .phone{background:#090D16;border:1px solid var(--line2);border-radius:20px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+  .phone .notch{width:32%;height:4px;background:#23304d;border-radius:3px;margin:3px auto 7px}
+  .phscreen{background:linear-gradient(180deg,#0F1627,#0C111C);border:1px solid var(--line);border-radius:13px;padding:11px 10px}
+  .phscreen .ph-top{font-size:9.5px;color:var(--faint);display:flex;justify-content:space-between;margin-bottom:8px;letter-spacing:.03em}
+  .phscreen .caller{font-size:12.5px;font-weight:700}
+  .phscreen .num{font-size:10px;color:var(--muted);margin-bottom:9px}
+  .verdict{font-size:11px;font-weight:700;padding:7px 9px;border-radius:8px;margin-bottom:8px;line-height:1.3;
+    color:#FF9A8A;background:rgba(214,72,56,.15);border:1px solid rgba(214,72,56,.4)}
+  .verdict.sm{display:inline-block;margin-bottom:10px;font-size:11.5px}
+  .phchips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:9px}
+  .phchips span{font-size:9.3px;color:var(--text);border:1px solid var(--line2);border-radius:5px;padding:3px 7px}
+  .advice{font-size:10.3px;color:var(--accent2);font-style:italic;margin-bottom:10px}
+  .phbtns{display:flex;gap:5px}
+  .phbtns .b{flex:1;text-align:center;font-size:9.3px;font-weight:600;padding:6px 2px;border-radius:7px;border:1px solid var(--line2);color:var(--muted)}
+  .phbtns .b.danger{color:#FF9A8A;border-color:rgba(214,72,56,.5);background:rgba(214,72,56,.1)}
+  .trlabel{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:2px 0 4px}
+  .transcript{font-size:10px;color:var(--muted);line-height:1.5;background:rgba(255,255,255,.03);border-radius:7px;padding:8px;margin-bottom:9px}
+  .vcap{font-size:11px;color:var(--faint);text-align:center;margin-top:9px}
 
   .cs-cta{margin-top:28px}
 
@@ -263,7 +283,7 @@
         <div>
           <div class="eyebrow">Case study</div>
           <h3>ScamCatcher</h3>
-          <p class="tagline">AI asistent, který prověří neznámý hovor dřív, než ho senior přijme: přepis hovoru, skóre podvodu 0–100 a jedním klepnutím rozhodne rodinný správce.</p>
+          <p class="tagline">AI asistent, který prověří neznámý hovor dřív, než ho senior přijme: přepis hovoru, skóre rizika 1–5 a jedním klepnutím rozhodne rodinný správce.</p>
         </div>
         <span class="status dev">● Ve vývoji</span>
       </div>
@@ -278,20 +298,47 @@
       <div class="cs-grid">
         <div>
           <div class="block"><h5>Problém</h5><p>Senioři jsou cílem telefonních podvodů — falešná banka, policie, „příbuzný v nouzi“. Rozhodují se <b>ve stresu a sami</b>, v momentě, kdy jde o peníze.</p></div>
-          <div class="block"><h5>Řešení</h5><p>Neznámý hovor projde přes AI asistenta: <b>přepíše ho</b>, vrátí <b>skóre podvodu 0–100</b> se signály a doporučením, a u rizikového hovoru rozhodne <b>rodinný správce</b> jedním klepnutím.</p></div>
+          <div class="block"><h5>Řešení</h5><p>Neznámý hovor projde přes AI asistenta: <b>přepíše ho</b>, vrátí <b>skóre rizika 1–5</b> se signály a doporučením, a u rizikového hovoru rozhodne <b>rodinný správce</b> jedním klepnutím.</p></div>
           <div class="block"><h5>Moje role</h5><p>Navrhuji produkt, datový model a bezpečnostní pravidla, stavím <b>Android aplikaci</b> (Kotlin / Compose, napojení na <b>CallScreeningService</b>) a backend s hodnocením hovoru přes <b>jazykový model</b>. Připravil jsem i red-team sadu scénářů pro testování odolnosti.</p></div>
           <div class="callout"><h5>Na čem záleží</h5><p>AI musí být <b>měřitelná a bezpečná</b>. Model vrací strukturovaný výstup (skóre, pásmo, signály s citací, doporučení jednou větou), oprávnění držím na nezbytné úrovni a nejistý výstup předávám člověku — ne automatu.</p></div>
           <div class="block"><h5>Stav</h5><p>Ve vývoji — hotový návrh produktu, kostra Android aplikace a napojení na API; <b>vydání se připravuje</b>.</p></div>
           <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>CallScreeningService</span><span>Firebase Auth</span><span>LLM</span><span>OpenAPI</span></div>
         </div>
         <div class="sc-visual">
+          <div class="phones">
+            <div class="phone">
+              <div class="notch"></div>
+              <div class="phscreen">
+                <div class="ph-top"><span>SCAMCATCHER</span><span>teď</span></div>
+                <div class="caller">Neznámé číslo</div>
+                <div class="num">+420 777 123 456</div>
+                <div class="verdict">Riziko 4 / 5 — pravděpodobně podvod</div>
+                <div class="phchips"><span>Falešná banka</span><span>Tlak a utajení</span></div>
+                <div class="advice">„Nezvedejte. Zavolejte do banky sami.“</div>
+                <div class="phbtns"><span class="b">Bezpečné</span><span class="b danger">Podvod</span><span class="b">Ověřím</span></div>
+              </div>
+            </div>
+            <div class="phone">
+              <div class="notch"></div>
+              <div class="phscreen">
+                <div class="ph-top"><span>DETAIL HOVORU</span><span>18:42</span></div>
+                <span class="verdict sm">4 / 5 · Podvod</span>
+                <div class="trlabel">Přepis</div>
+                <div class="transcript">„Dobrý den, volám z banky. Na účtu máte podezřelý pohyb, musíme ho hned zablokovat. Nikomu to neříkejte…“</div>
+                <div class="trlabel">Signály</div>
+                <div class="phchips"><span>Falešná instituce</span><span>Tlak a utajení</span><span>Vzdálený přístup</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="vcap">Náhled rozhraní (koncept) · appka je ve vývoji</div>
+
           <div class="logo"><img src="img/sc_logo.png" alt="ScamCatcher logo"></div>
           <div class="vcard">
             <div class="vt">Jak to funguje</div>
             <div class="flow">
               <div class="fstep"><span class="fn">1</span><div><b>Neznámé číslo</b><p>Senior nezvedá nebo je nejistý.</p></div></div>
               <div class="fstep"><span class="fn">2</span><div><b>Přesměrování na AI</b><p>Hovor projde přes asistenta ScamCatcher.</p></div></div>
-              <div class="fstep"><span class="fn">3</span><div><b>Přepis &amp; skóre 0–100</b><p>Model vrátí riziko, signály s citací a doporučení.</p></div></div>
+              <div class="fstep"><span class="fn">3</span><div><b>Přepis &amp; skóre 1–5</b><p>Model vrátí riziko, signály s citací a doporučení.</p></div></div>
               <div class="fstep"><span class="fn">4</span><div><b>Rozhodne správce</b><p>Rodinný správce rozhodne jedním klepnutím.</p></div></div>
             </div>
           </div>
