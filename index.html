@@ -53,9 +53,9 @@
   .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .hero-contact{margin-top:22px;color:var(--faint);font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
   .hero-contact a{color:var(--faint)} .hero-contact a:hover{color:var(--accent2)}
-  .photo{flex:0 0 184px;width:184px;height:184px;border-radius:16px;object-fit:cover;
-    border:1px solid var(--line2);box-shadow:0 20px 60px rgba(0,0,0,.55);filter:grayscale(.1)}
-  @media(max-width:720px){.photo{width:132px;height:132px;flex-basis:132px}.hero{gap:30px}}
+  .photo{flex:0 0 212px;width:212px;height:265px;border-radius:16px;object-fit:cover;object-position:center top;
+    border:1px solid var(--line2);box-shadow:0 20px 60px rgba(0,0,0,.55);filter:grayscale(.08)}
+  @media(max-width:720px){.photo{width:160px;height:200px;flex-basis:160px}.hero{gap:30px}}
 
   /* SECTION base */
   section{padding:76px 0;border-top:1px solid var(--line)}
@@ -118,11 +118,20 @@
   .shots figure{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
   .shots img{width:100%;border-radius:8px;display:block}
   .shots figcaption{font-size:11px;color:var(--faint);margin-top:7px}
-  .sc-visual{display:grid;gap:14px}
-  .sc-visual .logo{background:#F4F7FB;border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
-  .sc-visual .logo img{width:60%;max-width:190px;border-radius:16px}
-  .sc-visual .slide{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px}
-  .sc-visual .slide img{width:100%;border-radius:8px;display:block}
+  .sc-visual{display:grid;gap:16px}
+  .sc-visual .logo{background:#EEF2F8;border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center}
+  .sc-visual .logo img{width:150px;border-radius:18px}
+  .vcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .vcard .vt{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
+  .flow{display:grid;gap:10px}
+  .fstep{display:flex;gap:13px;align-items:flex-start}
+  .fstep .fn{flex:0 0 26px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    font-size:12.5px;font-weight:700;color:#0a0e19;background:var(--accent)}
+  .fstep b{font-size:14px;display:block}
+  .fstep p{font-size:12.6px;color:var(--muted);margin:1px 0 0}
+  .fstep .ln{flex:0 0 26px;display:flex;justify-content:center}
+  .sigchips{display:flex;flex-wrap:wrap;gap:8px}
+  .sigchips span{font-size:12.4px;color:var(--text);border:1px solid var(--line2);border-radius:7px;padding:5px 11px}
 
   .cs-cta{margin-top:28px}
 
@@ -188,8 +197,9 @@
         <div class="eyebrow" style="margin-bottom:16px">Kariéra</div>
         <div class="tl">
           <div class="item"><div class="yr">2026 — současnost</div><div class="role">AI-native vývoj &amp; rekvalifikace</div><div class="org">Vlastní projekty · Java / Spring Boot, Linux, AI nástroje</div></div>
-          <div class="item"><div class="yr">2022 — 2026</div><div class="role">L2 Specialist · DCA Engineer</div><div class="org">Ness Czech · Commerzbank (bankovní prostředí)</div></div>
+          <div class="item"><div class="yr">2025 — 2026</div><div class="role">L2 Specialist</div><div class="org">Ness Czech — incidenty, analýza, dokumentace</div></div>
           <div class="item"><div class="yr">2024</div><div class="role">Aplikační správce</div><div class="org">Letiště Praha — provoz a testování aplikace TAS</div></div>
+          <div class="item"><div class="yr">2022 — 2024</div><div class="role">DCA Engineer</div><div class="org">Commerzbank (bankovní prostředí) — provoz, automatizace, monitoring</div></div>
           <div class="item"><div class="yr">2018 — 2022</div><div class="role">Web Developer / L1 Support</div><div class="org">OSVČ — weby a e-shop, zákaznická podpora</div></div>
         </div>
         <div class="eyebrow" style="margin:22px 0 10px">Co umím</div>
@@ -224,7 +234,7 @@
 
       <div class="meta">
         <div><div class="k">Role</div><div class="v">Návrh + vývoj (end-to-end)</div></div>
-        <div><div class="k">Platforma</div><div class="v">Wear OS + Apple Watch</div></div>
+        <div><div class="k">Platforma</div><div class="v">Hodinky + telefon · Apple &amp; Android</div></div>
         <div><div class="k">Stav</div><div class="v">V produkci</div></div>
         <div><div class="k">Rok</div><div class="v">2026</div></div>
       </div>
@@ -235,7 +245,7 @@
           <div class="block"><h5>Řešení</h5><p>Nativní hodinková aplikace pro Wear OS i Apple Watch nad jedním realtime backendem. Ukazuje <b>směr, vzdálenost a kompas</b> k členům skupiny, rychlé zprávy i SOS.</p></div>
           <div class="block"><h5>Moje role</h5><p>Navrhl jsem produkt, architekturu i datový model. Kód jsem postavil <b>řízením AI agentů (Claude Code)</b> — čtu, validuji a odpovídám za výsledek. Otestoval na reálném hardwaru a dovedl až do App Store.</p></div>
           <div class="callout"><h5>Co bylo nejtěžší</h5><p>Čerstvost polohy na hodinkách. Práh „zastaralosti“ jsem měl stejně dlouhý jako interval časovače → jeden zápis se občas přeskočil a poloha se obnovovala dvakrát pomaleji. Opravil jsem to tak, že <b>časovač tiká rychleji než práh</b>, a ověřil přímo z logu zařízení. Bezpečnost navíc řeším na serveru — souhlas členů je vynucený v pravidlech databáze, ne v appce.</p></div>
-          <div class="block"><h5>Výsledek</h5><p>Apple Watch verze je <b>živá v App Store</b>; Wear OS míří do Google Play.</p></div>
+          <div class="block"><h5>Výsledek</h5><p>Apple Watch verze je <b>v App Store</b>. Verze pro <b>iPhone, Android telefon, Apple Watch i Wear OS</b> míří do produkce — společné vydání na App&nbsp;Store i Google&nbsp;Play.</p></div>
           <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Swift</span><span>Firebase Realtime DB</span><span>REST / SSE</span><span>Git</span></div>
           <div class="cs-cta"><a class="btn" href="https://apps.apple.com/app/id6819068360" target="_blank" rel="noopener">Otevřít v App Store ↗</a></div>
         </div>
@@ -277,8 +287,22 @@
         </div>
         <div class="sc-visual">
           <div class="logo"><img src="img/sc_logo.png" alt="ScamCatcher logo"></div>
-          <div class="slide"><img src="img/sc_workflow.png" alt="Workflow – cesta jednoho hovoru"></div>
-          <div class="slide"><img src="img/sc_signals.png" alt="Co AI v přepisu hledá"></div>
+          <div class="vcard">
+            <div class="vt">Jak to funguje</div>
+            <div class="flow">
+              <div class="fstep"><span class="fn">1</span><div><b>Neznámé číslo</b><p>Senior nezvedá nebo je nejistý.</p></div></div>
+              <div class="fstep"><span class="fn">2</span><div><b>Přesměrování na AI</b><p>Hovor projde přes asistenta ScamCatcher.</p></div></div>
+              <div class="fstep"><span class="fn">3</span><div><b>Přepis &amp; skóre 0–100</b><p>Model vrátí riziko, signály s citací a doporučení.</p></div></div>
+              <div class="fstep"><span class="fn">4</span><div><b>Rozhodne správce</b><p>Rodinný správce rozhodne jedním klepnutím.</p></div></div>
+            </div>
+          </div>
+          <div class="vcard">
+            <div class="vt">Co AI v přepisu hledá</div>
+            <div class="sigchips">
+              <span>Falešná instituce</span><span>Tlak a utajení</span><span>Vzdálený přístup</span>
+              <span>Kód z SMS / PIN</span><span>Příbuzný v nouzi</span><span>Investiční lákadla</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
