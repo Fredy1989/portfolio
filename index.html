@@ -4,117 +4,134 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vitalij Ljubačivskyj — AI Solutions Engineer</title>
-<meta name="description" content="Měním firemní procesy v reálná AI řešení — od vágního zadání po produkci. Portfolio projektů.">
+<meta name="description" content="IT inženýr, který s AI staví reálná řešení od nápadu po produkci. Case studies: WristRadar a ScamCatcher.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0D111C; --bg2:#0F1626; --panel:#131A2B; --panel2:#172036;
-    --accent:#6E8BFF; --accent2:#9FB2FF; --line:#222B42; --line2:#2C3754;
-    --text:#E7EAF2; --muted:#98A2B8; --faint:#6D768F; --ok:#49C68A;
+    --bg:#0B0F1A; --bg2:#0E1424; --panel:#121A2C; --panel2:#17203A;
+    --accent:#6E8BFF; --accent2:#A8BBFF; --amber:#F2B154;
+    --line:#1F283F; --line2:#2A3755; --text:#EAEDF5; --muted:#949EB7; --faint:#69728C; --ok:#49C68A;
+    --maxw:1120px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;
-    color:var(--text);background:var(--bg);line-height:1.62;-webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--text);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
   a{color:var(--accent2);text-decoration:none}
-  .eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;
-    font-weight:600;font-size:14.5px;background:var(--accent);color:#0b1020;border:1px solid var(--accent);
-    transition:background .15s,transform .15s}
+  .eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.17em;text-transform:uppercase;font-size:11.5px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:9px;font-weight:600;font-size:14.5px;
+    background:var(--accent);color:#0a0e19;border:1px solid var(--accent);transition:.16s}
   .btn:hover{background:var(--accent2);transform:translateY(-1px)}
   .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line2)}
-  .btn.ghost:hover{border-color:var(--accent);background:rgba(110,139,255,.07)}
+  .btn.ghost:hover{border-color:var(--accent);background:rgba(110,139,255,.08)}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+  .rv.in{opacity:1;transform:none}
 
   /* NAV */
-  nav{position:sticky;top:0;z-index:20;background:rgba(13,17,28,.82);backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  nav .brand{font-weight:700;letter-spacing:.01em}
-  nav .links{display:flex;gap:26px;font-size:14px}
-  nav .links a{color:var(--muted)}
-  nav .links a:hover{color:var(--text)}
-  @media(max-width:680px){nav .links{display:none}}
+  nav{position:sticky;top:0;z-index:30;background:rgba(11,15,26,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  nav .brand{font-weight:700}
+  nav .links{display:flex;gap:28px;font-size:14px}
+  nav .links a{color:var(--muted)} nav .links a:hover{color:var(--text)}
+  @media(max-width:720px){nav .links{display:none}}
 
   /* HERO */
-  header{padding:76px 0 40px;border-bottom:1px solid var(--line);
-    background:radial-gradient(900px 420px at 85% -10%, rgba(110,139,255,.14), transparent 60%)}
-  .hero{display:flex;gap:46px;align-items:center;flex-wrap:wrap}
-  .hero-txt{flex:1 1 470px}
-  .hero h1{font-size:clamp(30px,4.6vw,44px);line-height:1.14;font-weight:800;letter-spacing:-.01em;margin:14px 0 14px}
+  header{padding:92px 0 74px;position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;inset:0;z-index:0;
+    background:radial-gradient(760px 360px at 82% -8%, rgba(110,139,255,.18), transparent 60%),
+               radial-gradient(620px 340px at 5% 0%, rgba(168,187,255,.08), transparent 55%)}
+  .hero{position:relative;z-index:1;display:flex;gap:52px;align-items:center;flex-wrap:wrap}
+  .hero-txt{flex:1 1 480px}
+  .hero h1{font-size:clamp(32px,5vw,50px);line-height:1.1;font-weight:800;letter-spacing:-.025em;margin:16px 0 16px}
   .hero h1 em{font-style:normal;color:var(--accent2)}
-  .hero p.lead{font-size:clamp(15.5px,2.2vw,18px);color:var(--muted);max-width:580px}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-  .photo{flex:0 0 172px;width:172px;height:172px;border-radius:12px;object-fit:cover;
-    border:1px solid var(--line2);box-shadow:0 16px 44px rgba(0,0,0,.5);filter:grayscale(.12)}
-  .contactline{margin-top:20px;color:var(--faint);font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
-  .contactline a{color:var(--faint)}.contactline a:hover{color:var(--accent2)}
+  .hero .lead{font-size:clamp(16px,2.2vw,18.5px);color:var(--muted);max-width:600px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .hero-contact{margin-top:22px;color:var(--faint);font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
+  .hero-contact a{color:var(--faint)} .hero-contact a:hover{color:var(--accent2)}
+  .photo{flex:0 0 184px;width:184px;height:184px;border-radius:16px;object-fit:cover;
+    border:1px solid var(--line2);box-shadow:0 20px 60px rgba(0,0,0,.55);filter:grayscale(.1)}
+  @media(max-width:720px){.photo{width:132px;height:132px;flex-basis:132px}.hero{gap:30px}}
 
-  /* STATS */
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
-    border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:40px}
-  .stats div{background:var(--bg2);padding:20px 18px}
-  .stats b{display:block;font-size:24px;font-weight:800;color:var(--text)}
-  .stats span{font-size:12.5px;color:var(--muted)}
-  @media(max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}.photo{width:128px;height:128px;flex-basis:128px}}
-
-  section{padding:58px 0;border-bottom:1px solid var(--line)}
-  .sec-head{max-width:660px;margin-bottom:30px}
-  .sec-head h2{font-size:clamp(23px,3.2vw,30px);font-weight:800;letter-spacing:-.01em;margin:8px 0 8px}
-  .sec-head p{color:var(--muted)}
-
-  /* CASE STUDY */
-  .case{display:grid;grid-template-columns:1fr;gap:28px}
-  .case-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:14px}
-  .badge{display:inline-flex;align-items:center;gap:7px;color:var(--ok);font-size:12.5px;font-weight:600;
-    border:1px solid rgba(73,198,138,.3);background:rgba(73,198,138,.08);padding:5px 12px;border-radius:999px}
-  .badge.dev{color:#F2B154;border-color:rgba(242,177,84,.35);background:rgba(242,177,84,.09)}
-  .scshots{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:stretch}
-  .scshots .logo{background:#F4F7FB;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;align-items:center;justify-content:center}
-  .scshots .logo img{width:100%;max-width:200px;border-radius:14px}
-  .scshots .slides{display:grid;grid-template-rows:1fr 1fr;gap:16px}
-  .scshots .slides img{width:100%;border:1px solid var(--line);border-radius:10px;display:block}
-  @media(max-width:680px){.scshots{grid-template-columns:1fr}}
-  .case h3{font-size:24px;font-weight:800;margin:12px 0 4px}
-  .case .sub{color:var(--muted);max-width:620px}
-  .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);
-    border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:8px}
-  .feat li{list-style:none;background:var(--panel);padding:16px 18px}
-  .feat b{display:block;color:var(--text);font-size:14px;margin-bottom:3px}
-  .feat span{font-size:13px;color:var(--muted)}
-  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .shots figure{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
-  .shots img{width:100%;border-radius:8px;display:block}
-  .shots figcaption{font-size:11.5px;color:var(--faint);margin-top:8px}
-  @media(max-width:680px){.shots{grid-template-columns:repeat(2,1fr)}}
-
-  /* NUMBERED */
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-  .step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
-  .step .n{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.1em}
-  .step h4{font-size:16.5px;font-weight:700;margin:10px 0 6px}
-  .step p{color:var(--muted);font-size:14px}
-
-  /* PROJECTS */
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;transition:border-color .15s}
-  .card:hover{border-color:var(--line2)}
-  .card h4{font-size:16.5px;font-weight:700;margin-bottom:6px}
-  .card p{color:var(--muted);font-size:14px}
-  .card .tag{display:inline-block;margin-top:14px;font-size:11.5px;color:var(--muted);
-    border:1px solid var(--line2);border-radius:6px;padding:3px 9px}
+  /* SECTION base */
+  section{padding:76px 0;border-top:1px solid var(--line)}
+  .sec-label{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+  .sec-label h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em}
+  .sec-label .num{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.1em;border:1px solid var(--line2);
+    border-radius:7px;padding:5px 10px}
 
   /* ABOUT */
-  .two{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:start}
-  .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
-  .chip{background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:7px 13px;font-size:13px;color:var(--text)}
-  @media(max-width:680px){.two{grid-template-columns:1fr;gap:26px}}
+  .about{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start}
+  .about p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+  .about p b{color:var(--text);font-weight:600}
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);
+    border-radius:12px;overflow:hidden;margin-top:26px}
+  .how div{background:var(--panel);padding:18px}
+  .how .n{color:var(--accent);font-weight:700;font-size:12.5px}
+  .how h4{font-size:14.5px;margin:7px 0 4px}
+  .how p{font-size:12.8px;color:var(--muted);margin:0}
+  @media(max-width:760px){.about{grid-template-columns:1fr;gap:30px}.how{grid-template-columns:1fr}}
+  /* timeline */
+  .tl{position:relative;padding-left:22px}
+  .tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+  .tl .item{position:relative;padding:0 0 20px}
+  .tl .item::before{content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px rgba(110,139,255,.15)}
+  .tl .yr{font-size:12px;color:var(--faint);font-weight:600;letter-spacing:.03em}
+  .tl .role{font-weight:700;font-size:15px;margin:2px 0 2px}
+  .tl .org{font-size:13.5px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chip{background:var(--panel);border:1px solid var(--line2);border-radius:7px;padding:6px 12px;font-size:12.8px;color:var(--text)}
 
-  footer{padding:50px 0 64px}
-  footer h2{font-size:clamp(22px,3vw,28px);font-weight:800;margin:8px 0 6px}
-  footer .fcta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-  .fine{font-size:12.5px;color:var(--faint);margin-top:14px;border-top:1px solid var(--line);padding-top:18px}
+  /* CASE STUDY */
+  .cs{margin-top:8px}
+  .cs + .cs{margin-top:72px;padding-top:72px;border-top:1px solid var(--line)}
+  .cs .head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+  .cs h3{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.02em;margin:10px 0 6px}
+  .cs .tagline{color:var(--muted);max-width:640px;font-size:15.5px}
+  .status{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px}
+  .status.live{color:var(--ok);border:1px solid rgba(73,198,138,.3);background:rgba(73,198,138,.08)}
+  .status.dev{color:var(--amber);border:1px solid rgba(242,177,84,.32);background:rgba(242,177,84,.08)}
+  .meta{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;
+    overflow:hidden;margin:24px 0 30px}
+  .meta div{background:var(--bg2);padding:14px 18px;flex:1 1 180px}
+  .meta .k{font-size:11px;color:var(--faint);letter-spacing:.08em;text-transform:uppercase}
+  .meta .v{font-size:14px;color:var(--text);font-weight:600;margin-top:2px}
+  .cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  @media(max-width:860px){.cs-grid{grid-template-columns:1fr;gap:28px}}
+  .block{margin-bottom:22px}
+  .block h5{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
+  .block p{color:var(--muted);font-size:14.8px}
+  .block p b{color:var(--text);font-weight:600}
+  .callout{background:linear-gradient(180deg,rgba(110,139,255,.09),rgba(110,139,255,.03));
+    border:1px solid var(--line2);border-left:3px solid var(--accent);border-radius:10px;padding:16px 18px;margin:4px 0 22px}
+  .callout h5{color:var(--accent2)} .callout p{color:var(--text);font-size:14.3px}
+  .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .stack span{font-size:12.3px;color:var(--muted);border:1px solid var(--line2);border-radius:6px;padding:4px 10px}
+
+  /* visuals */
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .shots figure{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .shots img{width:100%;border-radius:8px;display:block}
+  .shots figcaption{font-size:11px;color:var(--faint);margin-top:7px}
+  .sc-visual{display:grid;gap:14px}
+  .sc-visual .logo{background:#F4F7FB;border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
+  .sc-visual .logo img{width:60%;max-width:190px;border-radius:16px}
+  .sc-visual .slide{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px}
+  .sc-visual .slide img{width:100%;border-radius:8px;display:block}
+
+  .cs-cta{margin-top:28px}
+
+  footer{padding:70px 0 72px;border-top:1px solid var(--line);
+    background:radial-gradient(640px 300px at 50% 120%, rgba(110,139,255,.14), transparent 60%)}
+  footer h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;margin:10px 0 8px}
+  footer p{color:var(--muted);max-width:560px}
+  footer .fcta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+  .fine{font-size:12.5px;color:var(--faint);margin-top:16px;border-top:1px solid var(--line);padding-top:18px}
 </style>
 </head>
 <body>
@@ -123,177 +140,158 @@
   <div class="wrap">
     <div class="brand">Vitalij&nbsp;Ljubačivskyj</div>
     <div class="links">
-      <a href="#case">WristRadar</a>
+      <a href="#about">O mně</a>
+      <a href="#wristradar">WristRadar</a>
       <a href="#scamcatcher">ScamCatcher</a>
-      <a href="#pristup">Přístup</a>
       <a href="#kontakt">Kontakt</a>
     </div>
   </div>
 </nav>
 
+<!-- HERO -->
 <header>
-  <div class="wrap">
-    <div class="hero">
-      <div class="hero-txt">
-        <div class="eyebrow">AI Solutions Engineer · AI-native builder</div>
-        <h1>Z nápadu do produkce.<br><em>S AI, za kterou ručím.</em></h1>
-        <p class="lead">Měním firemní procesy a nápady v reálná AI řešení, která lidé používají každý den. Spojuji vývoj řízený AI s porozuměním businessu i provozu z několika let v bankovním a enterprise IT — od vymezení scope přes prototyp až po produkci.</p>
-        <div class="hero-cta">
-          <a class="btn" href="https://apps.apple.com/app/id6819068360" target="_blank" rel="noopener">Moje aplikace v App&nbsp;Store</a>
-          <a class="btn ghost" href="#case">Prohlédnout case study</a>
-        </div>
-        <div class="contactline">
-          <a href="mailto:vitaliy.l@seznam.cz">vitaliy.l@seznam.cz</a>
-          <a href="https://github.com/vitalij-projekty" target="_blank" rel="noopener">GitHub</a>
-          <span>Praha, ČR · ŘP sk. B</span>
-        </div>
+  <div class="wrap hero">
+    <div class="hero-txt">
+      <div class="eyebrow">AI Solutions Engineer · AI-native builder</div>
+      <h1>Stavím reálná AI řešení — <em>od nápadu po produkci.</em></h1>
+      <p class="lead">Jsem IT inženýr s několikaletou praxí z bankovního a enterprise provozu, který dnes vývoj spojuje s AI. Řídím AI agenty, kriticky validuji jejich výstup a odpovídám za výsledek. Rozumím businessu, provozu i kódu.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#wristradar">Prohlédnout projekty</a>
+        <a class="btn ghost" href="#kontakt">Kontakt</a>
       </div>
-      <img class="photo" src="img/photo.png" alt="Vitalij Ljubačivskyj">
+      <div class="hero-contact">
+        <a href="mailto:vitaliy.l@seznam.cz">vitaliy.l@seznam.cz</a>
+        <a href="https://github.com/vitalij-projekty" target="_blank" rel="noopener">GitHub</a>
+        <span>Praha, ČR · ŘP sk. B</span>
+      </div>
     </div>
-
-    <div class="stats">
-      <div><b>App&nbsp;Store</b><span>vlastní vydaná aplikace</span></div>
-      <div><b>Každý&nbsp;den</b><span>práce s AI agenty a LLM</span></div>
-      <div><b>Enterprise</b><span>roky v bankovním IT</span></div>
-      <div><b>End&nbsp;to&nbsp;end</b><span>od zadání po produkci</span></div>
-    </div>
+    <img class="photo" src="img/photo.png" alt="Vitalij Ljubačivskyj">
   </div>
 </header>
 
-<section id="case">
+<!-- ABOUT -->
+<section id="about">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Case study</div>
-      <h2>Skupina Lokátor / WristRadar</h2>
-      <p>Hodinková aplikace pro souhlasné sdílení polohy ve skupině — navržená, postavená a vydaná řízením AI, otestovaná na reálném hardwaru.</p>
-    </div>
+    <div class="sec-label rv"><span class="num">01</span><h2>O mně</h2></div>
+    <div class="about">
+      <div class="rv">
+        <p>Několik let jsem pracoval v IT v <b>bankovním a enterprise prostředí</b> — provoz kritických aplikací, analýza požadavků a příčin problémů, řešení incidentů, monitoring a automatizace rutiny. Naučil jsem se pracovat tam, kde výpadek něco stojí: myslet na stabilitu, bezpečnost a prevenci, ne jen na hašení.</p>
+        <p>Teď to spojuji s <b>vývojem řízeným AI</b>. Nepíšu každý řádek ručně, ale ani slepě nepřebírám výstup modelu — vím, co chci postavit, zadám to, výstup kriticky ověřím a převezmu zodpovědnost. Takhle jsem od návrhu po produkci postavil vlastní aplikaci a pracuji na dalších. Umím mluvit s lidmi z businessu i s vývojáři, vymezit scope a dotáhnout řešení do konce.</p>
+        <div class="how">
+          <div><div class="n">01</div><h4>Pochopím zadání</h4><p>Z vágního problému udělám jasný scope s kritérii úspěchu.</p></div>
+          <div><div class="n">02</div><h4>Postavím s AI</h4><p>Řídím AI agenty, napojuji API a data, prototypuji a nasazuji.</p></div>
+          <div><div class="n">03</div><h4>Validuji a měřím</h4><p>Hlídám kvalitu, bezpečnost, náklady a limity LLM.</p></div>
+        </div>
+      </div>
 
-    <div class="case">
-      <div class="case-top">
+      <div class="rv">
+        <div class="eyebrow" style="margin-bottom:16px">Kariéra</div>
+        <div class="tl">
+          <div class="item"><div class="yr">2026 — současnost</div><div class="role">AI-native vývoj &amp; rekvalifikace</div><div class="org">Vlastní projekty · Java / Spring Boot, Linux, AI nástroje</div></div>
+          <div class="item"><div class="yr">2022 — 2026</div><div class="role">L2 Specialist · DCA Engineer</div><div class="org">Ness Czech · Commerzbank (bankovní prostředí)</div></div>
+          <div class="item"><div class="yr">2024</div><div class="role">Aplikační správce</div><div class="org">Letiště Praha — provoz a testování aplikace TAS</div></div>
+          <div class="item"><div class="yr">2018 — 2022</div><div class="role">Web Developer / L1 Support</div><div class="org">OSVČ — weby a e-shop, zákaznická podpora</div></div>
+        </div>
+        <div class="eyebrow" style="margin:22px 0 10px">Co umím</div>
+        <div class="chips">
+          <span class="chip">Řízení AI agentů</span><span class="chip">LLM &amp; prompty</span>
+          <span class="chip">API integrace</span><span class="chip">SQL · MySQL</span>
+          <span class="chip">Python · JavaScript</span><span class="chip">Java (OOP)</span>
+          <span class="chip">Git</span><span class="chip">Linux</span>
+          <span class="chip">Firebase</span><span class="chip">Analýza procesů</span>
+          <span class="chip">Monitoring (Zabbix)</span><span class="chip">AJ B1 · ČJ rodilý</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="wristradar">
+  <div class="wrap">
+    <div class="sec-label rv"><span class="num">02</span><h2>Projekty</h2></div>
+
+    <!-- WRISTRADAR -->
+    <div class="cs rv">
+      <div class="head">
         <div>
-          <span class="badge">● Vydáno v produkci</span>
-          <h3>Co jsem dodal</h3>
-          <p class="sub">Cross-platform hodinková aplikace (Wear OS + Apple Watch) nad společným backendem. Ukazuje směr, vzdálenost a kompas k členům skupiny. Souhlas se sdílením polohy je vynucený přímo v databázi — ne jen v aplikaci.</p>
+          <div class="eyebrow">Case study</div>
+          <h3>WristRadar / Skupina Lokátor</h3>
+          <p class="tagline">Hodinková aplikace pro souhlasné sdílení polohy ve skupině — radar se směrem, vzdáleností a kompasem k ostatním členům.</p>
         </div>
-        <a class="btn ghost" href="https://apps.apple.com/app/id6819068360" target="_blank" rel="noopener" style="white-space:nowrap">App&nbsp;Store ↗</a>
+        <span class="status live">● Vydáno v App Store</span>
       </div>
 
-      <ul class="feat">
-        <li><b>Cross-platform nativně</b><span>Wear OS (Kotlin) + Apple Watch (Swift), sdílený datový model</span></li>
-        <li><b>Realtime backend</b><span>Firebase Realtime Database, REST / SSE integrace</span></li>
-        <li><b>Bezpečnost na serveru</b><span>autorizace a souhlas členů vynucené v pravidlech DB (nevěřit klientovi)</span></li>
-        <li><b>Postaveno s AI</b><span>návrh i kód řízením AI agentů (Claude Code), výstup validovaný a otestovaný</span></li>
-        <li><b>Ověřeno na HW</b><span>test na Galaxy Watch; laděné senzory, kompas, čerstvost polohy a výdrž</span></li>
-        <li><b>Odpovědnost za výsledek</b><span>od návrhu po vydání v App Store a přípravu Google Play</span></li>
-      </ul>
-
-      <div class="shots">
-        <figure><img src="img/wr_radar.png" alt="Radar"><figcaption>Směr a vzdálenost</figcaption></figure>
-        <figure><img src="img/wr_group.png" alt="Skupina"><figcaption>Skupina členů</figcaption></figure>
-        <figure><img src="img/wr_message.png" alt="Zprávy"><figcaption>Rychlé zprávy</figcaption></figure>
-        <figure><img src="img/wr_sos.png" alt="SOS"><figcaption>SOS signál</figcaption></figure>
+      <div class="meta">
+        <div><div class="k">Role</div><div class="v">Návrh + vývoj (end-to-end)</div></div>
+        <div><div class="k">Platforma</div><div class="v">Wear OS + Apple Watch</div></div>
+        <div><div class="k">Stav</div><div class="v">V produkci</div></div>
+        <div><div class="k">Rok</div><div class="v">2026</div></div>
       </div>
-    </div>
-  </div>
-</section>
 
-<section id="scamcatcher">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Case study · ve vývoji</div>
-      <h2>ScamCatcher — AI proti telefonním podvodům</h2>
-      <p>AI asistent, který prověří neznámý hovor dřív, než ho přijme senior: přepis hovoru, skóre podvodu 0–100 a jedním klepnutím rozhodne rodinný správce. Vlastní návrh produktu, architektury a bezpečnosti.</p>
-    </div>
-
-    <div class="case">
-      <div class="case-top">
+      <div class="cs-grid">
         <div>
-          <span class="badge dev">● Ve vývoji · návrh produktu</span>
-          <h3>Moje role</h3>
-          <p class="sub">Navrhuji produkt, datový model a bezpečnostní pravidla, stavím <b>Android aplikaci</b> (Kotlin / Compose, napojení na <b>CallScreeningService</b>) a backend s hodnocením hovoru přes <b>jazykový model</b>. Součástí je i red-team sada pro testování odolnosti proti podvodným scénářům.</p>
+          <div class="block"><h5>Problém</h5><p>Skupiny v pohybu (rodina, výlet, akce) se špatně hledají. Mapová aplikace na telefonu je pomalá a nepraktická — chtěl jsem odpověď přímo na zápěstí: <b>kam jít a jak daleko to je</b>.</p></div>
+          <div class="block"><h5>Řešení</h5><p>Nativní hodinková aplikace pro Wear OS i Apple Watch nad jedním realtime backendem. Ukazuje <b>směr, vzdálenost a kompas</b> k členům skupiny, rychlé zprávy i SOS.</p></div>
+          <div class="block"><h5>Moje role</h5><p>Navrhl jsem produkt, architekturu i datový model. Kód jsem postavil <b>řízením AI agentů (Claude Code)</b> — čtu, validuji a odpovídám za výsledek. Otestoval na reálném hardwaru a dovedl až do App Store.</p></div>
+          <div class="callout"><h5>Co bylo nejtěžší</h5><p>Čerstvost polohy na hodinkách. Práh „zastaralosti“ jsem měl stejně dlouhý jako interval časovače → jeden zápis se občas přeskočil a poloha se obnovovala dvakrát pomaleji. Opravil jsem to tak, že <b>časovač tiká rychleji než práh</b>, a ověřil přímo z logu zařízení. Bezpečnost navíc řeším na serveru — souhlas členů je vynucený v pravidlech databáze, ne v appce.</p></div>
+          <div class="block"><h5>Výsledek</h5><p>Apple Watch verze je <b>živá v App Store</b>; Wear OS míří do Google Play.</p></div>
+          <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Swift</span><span>Firebase Realtime DB</span><span>REST / SSE</span><span>Git</span></div>
+          <div class="cs-cta"><a class="btn" href="https://apps.apple.com/app/id6819068360" target="_blank" rel="noopener">Otevřít v App Store ↗</a></div>
+        </div>
+        <div class="shots">
+          <figure><img src="img/wr_radar.png" alt="Radar"><figcaption>Směr a vzdálenost</figcaption></figure>
+          <figure><img src="img/wr_group.png" alt="Skupina"><figcaption>Skupina členů</figcaption></figure>
+          <figure><img src="img/wr_message.png" alt="Zprávy"><figcaption>Rychlé zprávy</figcaption></figure>
+          <figure><img src="img/wr_sos.png" alt="SOS"><figcaption>SOS signál</figcaption></figure>
         </div>
       </div>
+    </div>
 
-      <div class="scshots">
-        <div class="logo"><img src="img/sc_logo.png" alt="ScamCatcher logo"></div>
-        <div class="slides">
-          <img src="img/sc_workflow.png" alt="Workflow – cesta jednoho hovoru">
-          <img src="img/sc_signals.png" alt="Co AI v přepisu hledá">
+    <!-- SCAMCATCHER -->
+    <div class="cs rv" id="scamcatcher">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Case study</div>
+          <h3>ScamCatcher</h3>
+          <p class="tagline">AI asistent, který prověří neznámý hovor dřív, než ho senior přijme: přepis hovoru, skóre podvodu 0–100 a jedním klepnutím rozhodne rodinný správce.</p>
+        </div>
+        <span class="status dev">● Ve vývoji</span>
+      </div>
+
+      <div class="meta">
+        <div><div class="k">Role</div><div class="v">Návrh produktu · Android · bezpečnost</div></div>
+        <div><div class="k">Platforma</div><div class="v">Android</div></div>
+        <div><div class="k">Stav</div><div class="v">Ve vývoji</div></div>
+        <div><div class="k">Rok</div><div class="v">2026</div></div>
+      </div>
+
+      <div class="cs-grid">
+        <div>
+          <div class="block"><h5>Problém</h5><p>Senioři jsou cílem telefonních podvodů — falešná banka, policie, „příbuzný v nouzi“. Rozhodují se <b>ve stresu a sami</b>, v momentě, kdy jde o peníze.</p></div>
+          <div class="block"><h5>Řešení</h5><p>Neznámý hovor projde přes AI asistenta: <b>přepíše ho</b>, vrátí <b>skóre podvodu 0–100</b> se signály a doporučením, a u rizikového hovoru rozhodne <b>rodinný správce</b> jedním klepnutím.</p></div>
+          <div class="block"><h5>Moje role</h5><p>Navrhuji produkt, datový model a bezpečnostní pravidla, stavím <b>Android aplikaci</b> (Kotlin / Compose, napojení na <b>CallScreeningService</b>) a backend s hodnocením hovoru přes <b>jazykový model</b>. Připravil jsem i red-team sadu scénářů pro testování odolnosti.</p></div>
+          <div class="callout"><h5>Na čem záleží</h5><p>AI musí být <b>měřitelná a bezpečná</b>. Model vrací strukturovaný výstup (skóre, pásmo, signály s citací, doporučení jednou větou), oprávnění držím na nezbytné úrovni a nejistý výstup předávám člověku — ne automatu.</p></div>
+          <div class="block"><h5>Stav</h5><p>Ve vývoji — hotový návrh produktu, kostra Android aplikace a napojení na API; <b>vydání se připravuje</b>.</p></div>
+          <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>CallScreeningService</span><span>Firebase Auth</span><span>LLM</span><span>OpenAPI</span></div>
+        </div>
+        <div class="sc-visual">
+          <div class="logo"><img src="img/sc_logo.png" alt="ScamCatcher logo"></div>
+          <div class="slide"><img src="img/sc_workflow.png" alt="Workflow – cesta jednoho hovoru"></div>
+          <div class="slide"><img src="img/sc_signals.png" alt="Co AI v přepisu hledá"></div>
         </div>
       </div>
-
-      <ul class="feat">
-        <li><b>AI hodnocení hovoru</b><span>LLM vrací skóre 0–100, pásmo, signály s citací a doporučení jednou větou</span></li>
-        <li><b>Android · CallScreeningService</b><span>vlastní appka v Kotlin / Jetpack Compose, přesměrování a screening hovorů</span></li>
-        <li><b>Rodinný model</b><span>senior je chráněný, rozhodnutí dělá správce — bezpečné, auditovatelné</span></li>
-        <li><b>Bezpečnost &amp; API</b><span>Firebase Auth, oprávnění na nezbytnou úroveň, OpenAPI, red-team testování</span></li>
-      </ul>
     </div>
+
   </div>
 </section>
 
-<section id="pristup">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Jak pracuji</div>
-      <h2>AI jako nástroj, za který ručím</h2>
-      <p>Nepíšu každý řádek ručně, ale ani slepě nepřebírám výstup AI. Vím, co chci postavit, zadám to, výstup kriticky ověřím a převezmu zodpovědnost.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="n">01</div><h4>Pochopím zadání a byznys</h4><p>Z vágního problému udělám jasně ohraničený scope s konkrétními kritérii úspěchu. Poznám, kdy stačí jednodušší řešení.</p></div>
-      <div class="step"><div class="n">02</div><h4>Postavím s AI agenty</h4><p>Řídím AI nástroje (Claude Code, Copilot), napojuji API a data, rychle prototypuji a z osvědčeného dělám produkci.</p></div>
-      <div class="step"><div class="n">03</div><h4>Validuji a měřím</h4><p>Čtu a hodnotím kód, hlídám kvalitu, bezpečnost i náklady. Znám limity LLM — kontext, tokeny, halucinace, prompt injection.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="projekty">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Další projekty</div>
-      <h2>Co dál stavím</h2>
-    </div>
-    <div class="cards">
-      <div class="card"><h4>Automatizovaný obchodní bot</h4><p>Autonomní bot napojený na data a strategii; práce na optimalizaci výkonu a spolehlivosti.</p><span class="tag">Python · automatizace</span></div>
-      <div class="card"><h4>Generátory dokumentace</h4><p>Vlastní Python skripty (reportlab) generující rozsáhlé odborné příručky — layout, sazba, diagramy.</p><span class="tag">Python · automatizace</span></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap two">
-    <div>
-      <div class="eyebrow">O mně</div>
-      <h2 style="font-size:clamp(22px,3vw,28px);font-weight:800;margin:8px 0 10px">Business, provoz i kód</h2>
-      <p style="color:var(--muted)">Několik let jsem pracoval v IT v bankovním a enterprise prostředí (Ness Czech, Commerzbank, Letiště Praha) — provoz kritických aplikací, analýza požadavků a příčin problémů, řešení incidentů a automatizace rutiny. Dnes to spojuji s vývojem řízeným AI. Umím mluvit s lidmi z businessu i s vývojáři, vymezit scope a dotáhnout řešení do konce. Technická rozhodnutí posuzuji podle přínosu pro business — nestačí, že nástroj funguje, musí se i vyplatit.</p>
-    </div>
-    <div>
-      <div class="eyebrow">Co umím</div>
-      <div class="skills">
-        <span class="chip">Řízení AI agentů (Claude Code)</span>
-        <span class="chip">LLM &amp; prompty</span>
-        <span class="chip">API integrace</span>
-        <span class="chip">REST / SSE</span>
-        <span class="chip">SQL · MySQL</span>
-        <span class="chip">Python (základy)</span>
-        <span class="chip">JavaScript · HTML/CSS</span>
-        <span class="chip">Java (OOP)</span>
-        <span class="chip">Git &amp; GitHub</span>
-        <span class="chip">Linux · terminál</span>
-        <span class="chip">Firebase</span>
-        <span class="chip">Analýza procesů</span>
-        <span class="chip">Monitoring (Zabbix)</span>
-        <span class="chip">AJ (B1) · ČJ (rodilý)</span>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- CONTACT -->
 <footer id="kontakt">
-  <div class="wrap">
+  <div class="wrap rv">
     <div class="eyebrow">Kontakt</div>
     <h2>Rád ukážu, co jsem postavil.</h2>
-    <p style="color:var(--muted);max-width:560px">Hledám roli, kde můžu být blízko businessu, stavět reálná AI řešení vlastníma rukama a nést odpovědnost za výsledek.</p>
+    <p>Hledám roli, kde můžu být blízko businessu, stavět reálná AI řešení vlastníma rukama a nést odpovědnost za výsledek.</p>
     <div class="fcta">
       <a class="btn" href="mailto:vitaliy.l@seznam.cz">Napsat e-mail</a>
       <a class="btn ghost" href="https://apps.apple.com/app/id6819068360" target="_blank" rel="noopener">App Store</a>
@@ -303,5 +301,9 @@
   </div>
 </footer>
 
+<script>
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
