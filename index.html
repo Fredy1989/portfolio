@@ -69,6 +69,13 @@
   .case-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:14px}
   .badge{display:inline-flex;align-items:center;gap:7px;color:var(--ok);font-size:12.5px;font-weight:600;
     border:1px solid rgba(73,198,138,.3);background:rgba(73,198,138,.08);padding:5px 12px;border-radius:999px}
+  .badge.dev{color:#F2B154;border-color:rgba(242,177,84,.35);background:rgba(242,177,84,.09)}
+  .scshots{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:stretch}
+  .scshots .logo{background:#F4F7FB;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;align-items:center;justify-content:center}
+  .scshots .logo img{width:100%;max-width:200px;border-radius:14px}
+  .scshots .slides{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+  .scshots .slides img{width:100%;border:1px solid var(--line);border-radius:10px;display:block}
+  @media(max-width:680px){.scshots{grid-template-columns:1fr}}
   .case h3{font-size:24px;font-weight:800;margin:12px 0 4px}
   .case .sub{color:var(--muted);max-width:620px}
   .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);
@@ -116,9 +123,9 @@
   <div class="wrap">
     <div class="brand">Vitalij&nbsp;Ljubačivskyj</div>
     <div class="links">
-      <a href="#case">Case study</a>
+      <a href="#case">WristRadar</a>
+      <a href="#scamcatcher">ScamCatcher</a>
       <a href="#pristup">Přístup</a>
-      <a href="#projekty">Projekty</a>
       <a href="#kontakt">Kontakt</a>
     </div>
   </div>
@@ -190,6 +197,41 @@
   </div>
 </section>
 
+<section id="scamcatcher">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Case study · ve vývoji</div>
+      <h2>ScamCatcher — AI proti telefonním podvodům</h2>
+      <p>AI asistent, který prověří neznámý hovor dřív, než ho přijme senior: přepis hovoru, skóre podvodu 0–100 a jedním klepnutím rozhodne rodinný správce. Vlastní návrh produktu, architektury a bezpečnosti.</p>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <div>
+          <span class="badge dev">● Ve vývoji · návrh produktu</span>
+          <h3>Moje role</h3>
+          <p class="sub">Navrhuji produkt, datový model a bezpečnostní pravidla, stavím <b>Android aplikaci</b> (Kotlin / Compose, napojení na <b>CallScreeningService</b>) a backend s hodnocením hovoru přes <b>jazykový model</b>. Součástí je i red-team sada pro testování odolnosti proti podvodným scénářům.</p>
+        </div>
+      </div>
+
+      <div class="scshots">
+        <div class="logo"><img src="img/sc_logo.png" alt="ScamCatcher logo"></div>
+        <div class="slides">
+          <img src="img/sc_workflow.png" alt="Workflow – cesta jednoho hovoru">
+          <img src="img/sc_signals.png" alt="Co AI v přepisu hledá">
+        </div>
+      </div>
+
+      <ul class="feat">
+        <li><b>AI hodnocení hovoru</b><span>LLM vrací skóre 0–100, pásmo, signály s citací a doporučení jednou větou</span></li>
+        <li><b>Android · CallScreeningService</b><span>vlastní appka v Kotlin / Jetpack Compose, přesměrování a screening hovorů</span></li>
+        <li><b>Rodinný model</b><span>senior je chráněný, rozhodnutí dělá správce — bezpečné, auditovatelné</span></li>
+        <li><b>Bezpečnost &amp; API</b><span>Firebase Auth, oprávnění na nezbytnou úroveň, OpenAPI, red-team testování</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="pristup">
   <div class="wrap">
     <div class="sec-head">
@@ -212,7 +254,6 @@
       <h2>Co dál stavím</h2>
     </div>
     <div class="cards">
-      <div class="card"><h4>ScamCatcher</h4><p>Aplikace proti podvodným telefonátům — vyhodnocení hovoru, rodinná ochrana a backend s API. Ve vývoji.</p><span class="tag">Android · Firebase · API</span></div>
       <div class="card"><h4>Automatizovaný obchodní bot</h4><p>Autonomní bot napojený na data a strategii; práce na optimalizaci výkonu a spolehlivosti.</p><span class="tag">Python · automatizace</span></div>
       <div class="card"><h4>Generátory dokumentace</h4><p>Vlastní Python skripty (reportlab) generující rozsáhlé odborné příručky — layout, sazba, diagramy.</p><span class="tag">Python · automatizace</span></div>
     </div>
