@@ -28,7 +28,7 @@ nav a:hover{text-decoration:underline}
 .say{margin-block:auto;padding-top:48px}
 .role{margin-top:16px;font-size:20px;font-weight:500;color:#9fe0da}
 .lead{margin-top:24px;font-size:19px;line-height:1.55;color:#dcecea}
-.portrait{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.portrait{width:100%;height:100%;object-fit:cover;object-position:57% 0}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;font:600 16px "Red Hat Text",system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .hero .main,.end .main{background:var(--coral);border-color:var(--coral);color:#2a0d05}
