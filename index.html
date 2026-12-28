@@ -3,163 +3,216 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vitalij Ljubačivskyj – Software Engineer</title>
-<meta name="description" content="Software Engineer z Prahy. Staví aplikace s pomocí AI agentů: ScamCatcher a WristRadar. Praxe z bankovního a enterprise IT.">
-<meta property="og:title" content="Vitalij Ljubačivskyj – Software Engineer">
+<title>Vitalij Ljubačivskyj – podpora aplikací a AI development</title>
+<meta name="description" content="L2 podpora aplikací v bankovním a enterprise IT. Vlastní aplikace ScamCatcher a WristRadar postavené s AI agenty.">
+<meta property="og:title" content="Vitalij Ljubačivskyj – podpora aplikací a AI development">
 <meta property="og:description" content="Aplikace postavené s AI, od návrhu po vydání. Projekty, praxe a kontakt.">
 <meta property="og:type" content="profile">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306363d'/%3E%3Cpath d='M7 8h5l4 12 4-12h5l-7 17h-4z' fill='%23ff7a59'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://fredy1989.github.io/portfolio/">
+<meta property="og:image" content="https://fredy1989.github.io/portfolio/img/profilova.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1448'/%3E%3Cpath d='M7 8h5l4 12 4-12h5l-7 17h-4z' fill='%23ff8463'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&family=Instrument+Sans:wght@400..700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<nav aria-label="Hlavní">
+  <a href="#projekty">Projekty</a>
+  <a href="#praxe">Praxe</a>
+  <a href="#dovednosti">Dovednosti</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+
 <header class="hero">
-  <div class="intro">
-    <nav aria-label="Hlavní">
-      <a href="#projekty">Projekty</a>
-      <a href="#praxe">Praxe</a>
-      <a href="#dovednosti">Dovednosti</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-    <div class="say">
-      <h1>Vitalij Ljubačivskyj</h1>
-      <p class="role">Software Engineer, AI-assisted development, web</p>
-      <p class="lead">Stavím aplikace s pomocí AI agentů a dovádím je až k uživatelům. Agenty řídím, jejich kód čtu a kontroluji a za výsledek odpovídám. Opírám se o několik let praxe v bankovním a enterprise IT.</p>
-      <div class="acts">
-        <a class="btn main" href="mailto:vitaliy.l@seznam.cz">Napsat e-mail</a>
-        <button class="btn" id="pdf" type="button">Uložit CV jako PDF</button>
-      </div>
+  <h1>Vitalij Ljubačivskyj</h1>
+  <div class="stage">
+    <div class="half">
+      <h2>Podpora aplikací</h2>
+      <p>Několik let v bankovním a enterprise IT. Řešil jsem incidenty, hledal příčiny v logech a staral se o provoz kritických aplikací.</p>
+      <a class="btn main" href="mailto:vitaliy.l@seznam.cz">Napsat e-mail</a>
     </div>
+    <div class="half">
+      <h2>AI development</h2>
+      <p>Kód píší AI agenti. Já určuji, co mají postavit, výsledek testuji a dovádím ho až k uživatelům.</p>
+      <button class="btn" id="pdf" type="button">Uložit PDF</button>
+    </div>
+    <img class="portrait" src="img/portret-kod.webp" width="1500" height="1035" alt="Portrét Vitalije Ljubačivského, pravá polovina je složená ze zdrojového kódu aplikace WristRadar" fetchpriority="high">
   </div>
-  <img class="portrait" src="img/profilova.jpg" width="1199" height="1312" alt="Portrét Vitalije Ljubačivského">
 </header>
 
+<div class="page">
+<aside aria-label="Kde na stránce jste">
+  <a href="#projekty">Projekty</a>
+  <a href="#praxe">Praxe</a>
+  <a href="#dovednosti">Dovednosti</a>
+  <a href="#vzdelani">Vzdělání</a>
+  <a href="#kontakt">Kontakt</a>
+</aside>
 <main>
-<section class="band" id="projekty">
-  <div class="in duo">
-    <div class="txt">
-      <div class="name"><img src="img/scamcatcher.png" alt="" width="52" height="52"><h2>ScamCatcher</h2></div>
-      <p class="state">2026, vydáno v App Store a na Google Play</p>
-      <p>Hlasový AI asistent na příchozí hovory. Neznámé číslo nejdřív vyslechne on: zjistí, kdo volá a proč, hovor přepíše a označí riziko od 1 do 5. Rozhodnutí nechává na člověku.</p>
-      <ul class="facts">
-        <li><b>Každé hodnocení má důvod</b>Model cituje místa z přepisu, která ukazují na podvod.</li>
-        <li><b>Přepis je pro model jen text k posouzení</b>Pokyny, které by do hovoru vložil volající, nemá plnit.</li>
-        <li><b>Volající ví, s kým mluví</b>Asistent se představí jako AI a oznámí, že se hovor nahrává.</li>
-      </ul>
-      <p class="tech">Python, FastAPI, Claude API, Firebase, Swift, Kotlin</p>
-      <div class="links">
+<section id="projekty">
+  <h2>Projekty</h2>
+  <article class="proj">
+    <div class="top">
+      <div>
+        <h3 class="brand"><img src="img/sc-logo.webp" width="160" height="160" alt=""><img class="word" src="img/sc-napis.webp" width="667" height="82" alt="ScamCatcher"><span class="paper">ScamCatcher</span></h3>
+        <p class="state">2026, vydáno v App Store a na Google Play</p>
+        <div class="links">
         <a href="https://scamcatcher.cz">scamcatcher.cz</a>
         <a href="https://apps.apple.com/cz/app/id6835363745">App Store</a>
         <a href="https://play.google.com/store/apps/details?id=cz.vitalij.scamcatcher">Google Play</a>
       </div>
-    </div>
-    <div class="stage">
-      <div class="phone" role="img" aria-label="Ilustrace aplikace ScamCatcher: hovor označený jako podvod, riziko 5 z 5"><div class="scr">
-        <b>Detail hovoru</b>
-        <div class="card">
-          <span class="risk">Podvod, 5 z 5</span>
-          <strong>Neznámé číslo</strong>
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-          Vydával se za bezpečnostní oddělení banky a chtěl převést úspory na „bezpečný účet“.
-        </div>
-        <div class="card"><strong>Doporučení</strong>Nevolejte zpět. Ověřte to na čísle z platební karty.</div>
-        <div class="card"><strong>Vaše rozhodnutí</strong>
-          <div class="pick"><span>Bezpečné</span><span class="bad">Podvod</span><span>Ověřím</span></div>
-        </div>
-      </div></div>
-      <p class="note">Ilustrace podle aplikace, smyšlená data</p>
-    </div>
-  </div>
-</section>
-
-<section class="wr">
-  <img class="shot" src="img/wristradar-hory.jpg" width="1200" height="669" loading="lazy" alt="Hodinky na zápěstí ukazují šipku a vzdálenost 340 m k Alici, v pozadí horský hřeben">
-  <p class="cap">Ilustrační snímek</p>
-  <div class="band"><div class="in duo">
-    <div class="txt">
-      <h2>WristRadar</h2>
-      <p class="state">2026, vydáno v App Store pro Apple Watch a iPhone</p>
-      <p>Najde vaše lidi na horách i na festivalu. Hodinky ukážou šipku a vzdálenost k ostatním ve skupině, bez mapy a bez vytahování telefonu. Verzi pro Wear OS jsem otestoval na skutečných Galaxy Watch.</p>
-      <p class="tech">Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase, REST a Server-Sent Events</p>
-      <div class="links">
-        <a href="https://apps.apple.com/cz/app/id6819068360">App Store</a>
-        <a href="https://github.com/Fredy1989/wristradar-showcase">Ukázka projektu na GitHubu</a>
+      </div>
+      <div>
+        <p class="sum">Hlasový AI asistent na příchozí hovory. Neznámé číslo nejdřív vyslechne on: zjistí, kdo volá a proč, hovor přepíše a označí riziko od 1 do 5. Rozhodnutí nechává na člověku.</p>
+        <p class="tech">Python, FastAPI, Claude API, Firebase, Swift, Kotlin</p>
       </div>
     </div>
+    <div class="shots">
+      <img src="img/sc-hovory.webp" width="600" height="1304" alt="Seznam hovorů s úrovní rizika od 1 do 5">
+      <img src="img/sc-detail.webp" width="600" height="1304" alt="Detail hovoru označeného jako podvod, 5 z 5, s vysvětlením a doporučením">
+      <img src="img/sc-prepis.webp" width="600" height="1304" alt="Přepis rozhovoru mezi AI asistentem a volajícím">
+    </div>
     <ul class="facts">
-      <li><b>Souhlas hlídá databáze, ne aplikace</b>Nového člena musí schválit správce skupiny. Při auditu se našla cesta, jak to obejít. Opravu ověřil automatický test s 10 scénáři.</li>
-      <li><b>Jeden backend, dvě platformy</b>Apple Watch nedovolují trvalé spojení, které používá Wear OS. Data proto čtou přes běžné HTTP a obě verze se potkají v jedné skupině.</li>
+      <li><b>Každé hodnocení má důvod</b>Model cituje místa z přepisu, která ukazují na podvod.</li>
+      <li><b>Přepis je pro model jen text k posouzení</b>Pokyny, které by do hovoru vložil volající, nemá plnit.</li>
+      <li><b>Volající ví, s kým mluví</b>Asistent se představí jako AI a oznámí, že se hovor nahrává.</li>
+    </ul>
+    <p class="note">Snímky z aplikace pro iPhone, ukázkové údaje.</p>
+  </article>
+  <article class="proj">
+    <div class="top">
+      <div>
+        <h3 class="brand"><img class="round" src="img/wr-logo.webp" width="192" height="192" alt="">WristRadar</h3>
+        <p class="state">2026, vydáno v App Store pro Apple Watch a iPhone</p>
+        <div class="links">
+        <a href="https://apps.apple.com/cz/app/id6819068360">App Store</a>
+        <a href="https://github.com/Fredy1989/wristradar-showcase">Ukázka na GitHubu</a>
+      </div>
+      </div>
+      <div>
+        <p class="sum">Najde vaše lidi na horách i na festivalu. Hodinky ukážou šipku a vzdálenost k ostatním ve skupině, bez mapy a bez vytahování telefonu. Verzi pro Wear OS jsem otestoval na skutečných Galaxy Watch.</p>
+        <p class="tech">Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase, REST, SSE</p>
+      </div>
+    </div>
+    <div class="radar">
+      <img class="photo" src="img/wristradar-hory.jpg" width="1200" height="669" alt="Hodinky na zápěstí ukazují šipku a vzdálenost 340 m k Alici, v pozadí horský hřeben">
+      <ul class="dials">
+        <li><img src="img/wr-smer.webp" width="320" height="320" alt="">Směr a vzdálenost</li>
+        <li><img src="img/wr-zpravy.webp" width="320" height="320" alt="">Rychlé zprávy</li>
+        <li><img src="img/wr-barva.webp" width="320" height="320" alt="">Barva pro každého</li>
+        <li><img src="img/wr-sos.webp" width="320" height="320" alt="">Nouzové SOS</li>
+      </ul>
+    </div>
+    <ul class="facts">
+      <li><b>Souhlas hlídá databáze, ne aplikace</b>Nového člena schvaluje správce. Při auditu se našla cesta, jak to obejít. Opravu ověřil test s 10 scénáři.</li>
+      <li><b>Jeden backend, dvě platformy</b>Apple Watch čtou data přes běžné HTTP, Wear OS přes trvalé spojení. Potkají se v jedné skupině.</li>
       <li><b>Šetří baterii</b>Poloha se odesílá, až když se člověk opravdu pohne, jinak jen občas.</li>
     </ul>
-  </div></div>
+    <p class="note">Fotografie je ilustrační, obrazovky jsou z verze pro Wear OS.</p>
+  </article>
+
+  <h3 class="more">Další projekty</h3>
+  <ul class="list">
+    <li><div><b>Databáze investorů</b><span class="when">2026</span></div><div><p>Pilot databáze českých investorů: 43 ověřených záznamů, každý údaj má odkaz na veřejný zdroj. Při ruční kontrole vzorku odpovídalo zdroji 49 z 51 údajů. Dva AI agenti pracovali nezávisle a navzájem se kontrolovali.</p><p class="tech">Python, Claude Code, <a href="https://github.com/Fredy1989/investor-db">kód na GitHubu</a></p></div></li>
+    <li><div><b>Obchodní bot</b><span class="when">2026, výzkum uzavřen</span></div><div><p>Automatizované obchodování nad MetaTraderem 5 s řízením rizika, webovým panelem a ovládáním z Telegramu. Ze 17 hypotéz a asi 290 konfigurací žádná neměla ověřitelnou výhodu, a tak bot od července neobchoduje.</p><p class="tech">Python, pandas, MetaTrader 5, PowerShell</p></div></li>
+  </ul>
 </section>
 
-<section class="band bot"><div class="in duo">
-  <div class="txt">
-    <h2>Obchodní bot</h2>
-    <p class="state">2026, výzkum uzavřen</p>
-    <p>Automatizované obchodování nad MetaTraderem 5 s řízením rizika, webovým panelem, ovládáním z Telegramu a hlídačem, který systém po výpadku znovu spustí.</p>
-    <p class="tech">Python, pandas, MetaTrader 5, PowerShell</p>
-  </div>
-  <ul class="facts">
-    <li><b>17 hypotéz, asi 290 konfigurací</b>Každou jsem testoval i na datech, která při ladění neviděla.</li>
-    <li><b>Rozhodla data</b>Žádná strategie neprokázala ověřitelnou výhodu, a tak bot od července 2026 neobchoduje.</li>
-  </ul>
-</div></section>
-
-<section class="band" id="praxe" style="padding-top:0"><div class="in">
+<section id="praxe">
   <h2>Praxe</h2>
-  <ul class="list">
-    <li><span class="when">duben 2026 – současnost</span><div><h3>AI vývoj a vlastní softwarové projekty, na volné noze</h3><p>Java a Spring Boot, webový vývoj a Linux. Každodenní práce s AI nástroji a Gitem.</p></div></li>
-    <li><span class="when">2022 – 2026</span><div><h3>L2 Specialist / DCA Engineer, Ness Czech a Commerzbank</h3><p>Provoz a podpora kritických aplikací, analýza logů a řešení incidentů. Automatizace rutinních úloh a tvorba runbooků. Na Letišti Praha analýza požadavků a spolupráce na testování nového modulu.</p></div></li>
-    <li><span class="when">červenec 2018 – leden 2022</span><div><h3>Web Developer / L1 Support, OSVČ</h3><p>Vývoj a údržba webových stránek a e-shopu v HTML, CSS, PHP a JavaScriptu, včetně nasazení a podpory.</p></div></li>
+  <ul class="list jobs">
+    <li><span class="when">duben 2026 – současnost</span><div>
+      <h3>AI development a vlastní projekty</h3>
+      <p class="firm">Na volné noze</p>
+      <ul class="did"><li>ScamCatcher a WristRadar od nápadu až po vydání v obchodech</li><li>Zadávání úkolů AI agentům, kteří píší kód, a testování výsledku</li><li>Průběžné kurzy: Java a Spring Boot, webový vývoj, Linux</li></ul>
+      <ul class="tools"><li><svg aria-hidden="true"><use href="img/ikony.svg#claude"/></svg>Claude Code</li><li><svg aria-hidden="true"><use href="img/ikony.svg#githubcopilot"/></svg>GitHub Copilot</li><li><svg aria-hidden="true"><use href="img/ikony.svg#firebase"/></svg>Firebase</li><li><svg aria-hidden="true"><use href="img/ikony.svg#git"/></svg>Git</li></ul>
+    </div></li>
+    <li><span class="when">2025 – 2026</span><div>
+      <h3>L2 Specialist</h3>
+      <p class="firm">Ness Czech, Praha</p>
+      <ul class="did"><li>Řešení incidentů a požadavků na platformě DTM od nahlášení po vyřešení</li><li>Analýza logů a hledání příčin chyb mezi komponentami</li><li>Koordinace interních týmů, subdodavatelů a zákazníků, dodržování SLA</li><li>Technická dokumentace a znalostní báze</li></ul>
+      
+    </div></li>
+    <li><span class="when">2024</span><div>
+      <h3>Aplikační správce</h3>
+      <p class="firm">Letiště Praha</p>
+      <ul class="did"><li>Provoz aplikace TAS a řešení havarijních situací</li><li>Analýza požadavků a spolupráce na testování nového modulu</li><li>Komunikace s dodavateli softwaru, správa dokumentace</li></ul>
+      
+    </div></li>
+    <li><span class="when">2022 – 2024</span><div>
+      <h3>DCA Engineer</h3>
+      <p class="firm">Commerzbank, Praha</p>
+      <ul class="did"><li>Provoz platformy Data Center Automation v regulovaném bankovním prostředí</li><li>Automatizace rutinních úloh a tvorba runbooků</li><li>Monitoring produkčních systémů, nasazování změn a koordinace kritických incidentů</li></ul>
+      <ul class="tools"><li><svg aria-hidden="true"><use href="img/ikony.svg#bmcsoftware"/></svg>BMC Orchestrator</li><li><svg aria-hidden="true"><use href="img/ikony.svg#bmcsoftware"/></svg>BladeLogic</li><li><svg aria-hidden="true"><use href="img/ikony.svg#mysql"/></svg>MySQL</li></ul>
+    </div></li>
+    <li><span class="when">2018 – 2022</span><div>
+      <h3>Správa webů / L1 podpora</h3>
+      <p class="firm">OSVČ</p>
+      <ul class="did"><li>Správa a údržba webových stránek a e-shopu</li><li>Zákaznická podpora a dokumentace</li></ul>
+    </div></li>
   </ul>
-</div></section>
+</section>
 
-<section class="band" id="dovednosti" style="padding-top:0"><div class="in cols">
-  <div>
-    <h2>Dovednosti</h2>
-    <ul class="plain">
-      <li><b>Vývoj s AI</b>Řízení agentů (Claude Code, GitHub Copilot), práce s Claude a Gemini, kontrola a opravy generovaného kódu</li>
-      <li><b>Web a aplikace</b>HTML, CSS, JavaScript, PHP, REST API, základy Reactu, základy scrapingu a automatizace</li>
-      <li><b>Jazyky a data</b>Java (OOP), SQL, MySQL, základy Pythonu a PostgreSQL</li>
-      <li><b>Nástroje a provoz</b>Git, terminál, Linux, Windows, testování, dokumentace</li>
-      <li><b>Řeči</b>Čeština (rodilý mluvčí), angličtina B1</li>
-    </ul>
+<section id="dovednosti">
+  <h2>Dovednosti</h2>
+  <div class="duo">
+    <div class="work">
+      <h3>Podpora aplikací</h3>
+      <p>Z praxe v bance, na letišti a v enterprise IT</p>
+      <ul class="did"><li>Řešení incidentů a požadavků na úrovni L2</li><li>Monitoring a analýza logů</li><li>Runbooky a technická dokumentace</li><li>Domluva s dodavateli, vývojáři a zákazníky</li></ul>
+      <ul class="tools"><li><svg aria-hidden="true"><use href="img/ikony.svg#servicenow"/></svg>ServiceNow</li><li><svg aria-hidden="true"><use href="img/ikony.svg#jira"/></svg>Jira</li><li><svg aria-hidden="true"><use href="img/ikony.svg#zabbix"/></svg>Zabbix</li><li><svg aria-hidden="true"><use href="img/ikony.svg#bmcsoftware"/></svg>BMC</li><li><svg aria-hidden="true"><use href="img/ikony.svg#linux"/></svg>Linux</li><li><svg aria-hidden="true"><use href="img/ikony.svg#windows"/></svg>Windows</li></ul>
+    </div>
+    <div class="ai">
+      <h3>AI development</h3>
+      <p>Z vlastních projektů, kód píší AI agenti</p>
+      <ul class="did"><li>Návrh aplikace a zadání pro AI agenty</li><li>Řízení více agentů, kteří se navzájem kontrolují</li><li>Testování na skutečných zařízeních</li><li>Vydání v App Store a na Google Play</li></ul>
+      <ul class="tools"><li><svg aria-hidden="true"><use href="img/ikony.svg#claude"/></svg>Claude Code</li><li><svg aria-hidden="true"><use href="img/ikony.svg#githubcopilot"/></svg>GitHub Copilot</li><li><svg aria-hidden="true"><use href="img/ikony.svg#googlegemini"/></svg>Gemini</li><li><svg aria-hidden="true"><use href="img/ikony.svg#firebase"/></svg>Firebase</li><li><svg aria-hidden="true"><use href="img/ikony.svg#git"/></svg>Git</li></ul>
+    </div>
   </div>
-  <div>
-    <h2>Vzdělání</h2>
-    <ul class="plain">
-      <li><b>Java / OOP, 2026</b>OneStep Academy, IT Network</li>
-      <li><b>Spring Boot a webový vývoj, 2026</b>IT Network</li>
-      <li><b>Linux, DevOps / CompTIA, 2026</b>Labex.io</li>
-      <li><b>Developing an AI/ML Strategy</b>Percipio</li>
-      <li><b>SŠ odborné přípravy technickohospodářská</b>Praha</li>
+  <dl class="plus">
+    <div><dt>Základy a kurzy</dt><dd>Java, Spring Boot, SQL a MySQL, HTML, CSS, JavaScript, PHP, React, Python</dd></div>
+    <div><dt>Řeči</dt><dd>Čeština (rodilý mluvčí), angličtina B1</dd></div>
+  </dl>
+</section>
+
+<section id="vzdelani">
+  <h2>Vzdělání</h2>
+  <ul class="edu">
+      <li><b>Java / OOP</b><span>OneStep Academy, IT Network, 2026</span></li>
+      <li><b>Spring Boot a webový vývoj</b><span>IT Network, 2026</span></li>
+      <li><b>Linux, DevOps / CompTIA</b><span>Labex.io, 2026</span></li>
+      <li><b>Developing an AI/ML Strategy</b><span>Percipio</span></li>
+      <li><b>SŠ odborné přípravy technickohospodářská</b><span>Praha</span></li>
     </ul>
-  </div>
-</div></section>
+</section>
 </main>
+</div>
 
-<footer class="band end" id="kontakt"><div class="in">
-  <h2>Ozvěte se mi</h2>
-  <p>Rád ukážu, jak projekty fungují uvnitř.</p>
-  <div class="acts">
-    <a class="btn main" href="mailto:vitaliy.l@seznam.cz">Napsat e-mail</a>
-    <a class="btn" href="https://www.linkedin.com/in/vitalij-ljuba%C4%8Divskyj-070b91177/">LinkedIn</a>
-    <a class="btn" href="https://github.com/Fredy1989">GitHub</a>
+<footer class="end" id="kontakt">
+  <div>
+    <h2>Ozvěte se mi</h2>
+    <p>Praha, občan ČR, řidičský průkaz sk. B</p>
   </div>
   <ul class="info">
-    <li><a href="mailto:vitaliy.l@seznam.cz">vitaliy.l@seznam.cz</a></li>
-    <li><a href="tel:+420775852549">+420 775 852 549</a></li>
-    <li class="po"><a href="https://www.linkedin.com/in/vitalij-ljuba%C4%8Divskyj-070b91177/">linkedin.com/in/vitalij-ljubačivskyj-070b91177</a></li>
-    <li class="po"><a href="https://github.com/Fredy1989">github.com/Fredy1989</a></li>
-    <li>Praha</li><li>Občan ČR</li><li>Řidičský průkaz sk. B</li>
+    <li><span>E-mail</span><a href="mailto:vitaliy.l@seznam.cz">vitaliy.l@seznam.cz</a></li>
+    <li><span>Telefon</span><a href="tel:+420775852549">+420 775 852 549</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/vitalij-ljuba%C4%8Divskyj-070b91177/">vitalij-ljubačivskyj</a></li>
+    <li><span>GitHub</span><a href="https://github.com/Fredy1989">github.com/Fredy1989</a></li>
   </ul>
-</div></footer>
+</footer>
 
-<script>document.getElementById('pdf').addEventListener('click',()=>window.print())</script>
+<script>
+document.getElementById('pdf').addEventListener('click',()=>window.print());
+// Boční ukazatel: zvýrazní sekci, která je právě v horní části okna
+const items=[...document.querySelectorAll('aside a')].map(a=>({a,s:document.querySelector(a.hash)}));
+const mark=()=>{
+  const end=innerHeight+scrollY>=document.documentElement.scrollHeight-2;
+  const now=end?items[items.length-1]:items.filter(i=>i.s.getBoundingClientRect().top<innerHeight*.4).pop()||items[0];
+  items.forEach(i=>{i.a.classList.toggle('on',i===now);i===now?i.a.setAttribute('aria-current','true'):i.a.removeAttribute('aria-current')});
+};
+addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>
